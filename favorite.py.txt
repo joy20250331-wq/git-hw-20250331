@@ -1,0 +1,8 @@
+N = 20
+nums = [0] * N
+for i in range(N):
+    num = int(input("Enter an integer: "))
+    nums[i] = num
+
+print("The numbers in reverse order are:")
+print(nums[::-1])
